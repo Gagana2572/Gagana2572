@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/gaganamanohara"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:gaganamanohara@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://gagana-product-portfolio.base44.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  </a>
 </p>
 
 ---
@@ -50,19 +50,6 @@
 
 ---
 
-###  GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gagana2572&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gagana2572&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gagana2572&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ###  Publication
 
 Co-authored peer-reviewed research published in **JETIR (2024)** proposing a hybrid Blockchain-IoT architecture for tamper-proof food supply chain traceability.
@@ -77,8 +64,5 @@ Co-authored peer-reviewed research published in **JETIR (2024)** proposing a hyb
   </a>
   <a href="mailto:gaganamanohara@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://gagana-product-portfolio.base44.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white" />
   </a>
 </p>
