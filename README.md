@@ -5,16 +5,17 @@
 
 
 <p align="center">
-  <a href="https://linkedin.com/in/gaganamanohara"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:gaganamanohara@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  </a>
+  <a href="https://linkedin.com/in/gaganamanohara"><img src="https://cdn.simpleicons.org/linkedin/0077B5" width="32" height="32" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:gaganamanohara@gmail.com"><img src="https://cdn.simpleicons.org/gmail/D14836" width="32" height="32" /></a>
+  &nbsp;&nbsp;
 </p>
 
 ---
 
 -  Graduated with an **M.S. in Information Systems** from Northeastern University (May 2026)
 -  Data Analyst with experience in **SQL, ETL pipelines, Power BI/Tableau, and Python-based analytics**
--  Also explore **AI/ML, RAG pipelines, and Agentic AI frameworks** — from churn prediction models to LLM-powered tools
+-  Also explore **AI/ML, RAG pipelines, and Agentic AI frameworks**  from churn prediction models to LLM-powered tools
 -  I enjoy turning messy, unstructured data into **clear, decision-ready insights**
 -  Reach me at **gaganamanohara@gmail.com**
 -  Based in Boston, MA
@@ -24,16 +25,17 @@
 ###  Tech Stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/SQL_Server-1F2937?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927" />
-  <img src="https://img.shields.io/badge/PostgreSQL-1F2937?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/Snowflake-1F2937?style=for-the-badge&logo=snowflake&logoColor=29B5E8" />
-  <img src="https://img.shields.io/badge/Databricks-1F2937?style=for-the-badge&logo=databricks&logoColor=FF3621" />
-  <img src="https://img.shields.io/badge/Python-1F2937?style=for-the-badge&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/Power_BI-1F2937?style=for-the-badge&logo=powerbi&logoColor=F2C811" />
-  <img src="https://img.shields.io/badge/Tableau-1F2937?style=for-the-badge&logo=tableau&logoColor=E97627" />
-  <img src="https://img.shields.io/badge/Looker-1F2937?style=for-the-badge&logo=looker&logoColor=4285F4" />
-  <img src="https://img.shields.io/badge/TensorFlow-1F2937?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" />
-  <img src="https://img.shields.io/badge/Scikit_Learn-1F2937?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
+  <img src="https://img.shields.io/badge/SQL-white?style=for-the-badge&logo=mysql&logoColor=4479A1" />
+  <img src="https://img.shields.io/badge/Python-white?style=for-the-badge&logo=python&logoColor=3776AB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-white?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+  <img src="https://img.shields.io/badge/SQL_Server-white?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927" />
+  <img src="https://img.shields.io/badge/Power_BI-white?style=for-the-badge&logo=powerbi&logoColor=F2C811" />
+  <img src="https://img.shields.io/badge/Tableau-white?style=for-the-badge&logo=tableau&logoColor=E97627" />
+  <img src="https://img.shields.io/badge/Looker-white?style=for-the-badge&logo=looker&logoColor=4285F4" />
+  <img src="https://img.shields.io/badge/Snowflake-white?style=for-the-badge&logo=snowflake&logoColor=29B5E8" />
+  <img src="https://img.shields.io/badge/Databricks-white?style=for-the-badge&logo=databricks&logoColor=FF3621" />
+  <img src="https://img.shields.io/badge/TensorFlow-white?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" />
+  <img src="https://img.shields.io/badge/Scikit_Learn-white?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
 </p>
 
 ---
@@ -57,9 +59,11 @@ Co-authored peer-reviewed research published in **JETIR (2024)** proposing a hyb
 
 <p align="left">
   <a href="https://linkedin.com/in/gaganamanohara" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" />
+    <img src="https://cdn.simpleicons.org/linkedin/0077B5" width="32" height="32" />
   </a>
+  &nbsp;&nbsp;
   <a href="mailto:gaganamanohara@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" />
+    <img src="https://cdn.simpleicons.org/gmail/D14836" width="32" height="32" />
   </a>
+  &nbsp;&nbsp;
 </p>
