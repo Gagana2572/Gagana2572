@@ -3,9 +3,6 @@
 <h2 align="center">Hi, I'm Gagana Manohara</h2>
 <h3 align="center">Data Analyst | MS in Information Systems @ Northeastern University</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Gagana2572&label=Profile%20views&color=b83280&style=flat" alt="Gagana2572" />
-</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/gaganamanohara"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -27,16 +24,16 @@
 ###  Tech Stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" />
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_Server-1F2937?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927" />
+  <img src="https://img.shields.io/badge/PostgreSQL-1F2937?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+  <img src="https://img.shields.io/badge/Snowflake-1F2937?style=for-the-badge&logo=snowflake&logoColor=29B5E8" />
+  <img src="https://img.shields.io/badge/Databricks-1F2937?style=for-the-badge&logo=databricks&logoColor=FF3621" />
+  <img src="https://img.shields.io/badge/Python-1F2937?style=for-the-badge&logo=python&logoColor=3776AB" />
+  <img src="https://img.shields.io/badge/Power_BI-1F2937?style=for-the-badge&logo=powerbi&logoColor=F2C811" />
+  <img src="https://img.shields.io/badge/Tableau-1F2937?style=for-the-badge&logo=tableau&logoColor=E97627" />
+  <img src="https://img.shields.io/badge/Looker-1F2937?style=for-the-badge&logo=looker&logoColor=4285F4" />
+  <img src="https://img.shields.io/badge/TensorFlow-1F2937?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" />
+  <img src="https://img.shields.io/badge/Scikit_Learn-1F2937?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
 </p>
 
 ---
