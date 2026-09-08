@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <a href="https://linkedin.com/in/gaganamanohara"><img src="https://cdn.simpleicons.org/linkedin/0077B5" width="32" height="32" /></a>
+  <a href="https://linkedin.com/in/gaganamanohara"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" height="32" /></a>
   &nbsp;&nbsp;
   <a href="mailto:gaganamanohara@gmail.com"><img src="https://cdn.simpleicons.org/gmail/D14836" width="32" height="32" /></a>
   &nbsp;&nbsp;
@@ -59,7 +59,7 @@ Co-authored peer-reviewed research published in **JETIR (2024)** proposing a hyb
 
 <p align="left">
   <a href="https://linkedin.com/in/gaganamanohara" target="_blank">
-    <img src="https://cdn.simpleicons.org/linkedin/0077B5" width="32" height="32" />
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" height="32" />
   </a>
   &nbsp;&nbsp;
   <a href="mailto:gaganamanohara@gmail.com">
