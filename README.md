@@ -1,6 +1,6 @@
 # Gagana Manohara
 
-Data Analyst | AI & Analytics | MS in Information Systems @ Northeastern University[cite: 2]
+Data Analyst | AI & Analytics | MS in Information Systems @ Northeastern University
 
 <p align="left">
   <a href="https://www.linkedin.com/in/gaganamanohara" target="_blank">
@@ -13,11 +13,11 @@ Data Analyst | AI & Analytics | MS in Information Systems @ Northeastern Univers
 
 ---
 
-Turn messy tables, behavioral signals, and AI workflows into clear decisions. MS in Information Systems graduate from Northeastern University (May 2026) and B.E. in Information Science graduate from VVCE, building practical systems across SQL, Python, BI dashboards, and applied AI[cite: 2].
+Turn messy tables, behavioral signals, and AI workflows into clear decisions. MS in Information Systems graduate from Northeastern University (May 2026) and B.E. in Information Science graduate from VVCE, building practical systems across SQL, Python, BI dashboards, and applied AI.
 
 ---
 
-## What I Build
+## What I Built
 
 **Customer Churn & Behavioral Modeling**  
 Leakage-free RFM feature engineering in SQLite and `pandas` (using a `2018-05-01` cutoff and 90-day observation window through `2018-08-01` on the Olist dataset), paired with statistical screening and Logistic Regression and Random Forest models highlighting `recency_days` under class imbalance.
@@ -27,9 +27,6 @@ An AI Drug Interaction Checker built to check multi-drug combinations and surfac
 
 **Decision Dashboards & Data Models**  
 Star-schema dimensional models and DAX measures in Power BI alongside interactive sales dashboards in Tableau Public.
-
-**Traceable Systems Research**  
-Co-authored peer-reviewed work published in **JETIR (2024)** on a hybrid Blockchain-IoT architecture for tamper-proof food supply chain traceability[cite: 1].
 
 ---
 
