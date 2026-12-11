@@ -1,4 +1,4 @@
-<h1 align="center">Hey Folks 👋</h1>
+<h1 align="center">Hey Folks!</h1>
 
 <h2 align="center">Hi, I'm Gagana Manohara</h2>
 <h3 align="center">Data Analyst | AI & Analytics | MS in Information Systems @ Northeastern University</h3>
@@ -13,16 +13,16 @@
 
 ---
 
-- 🎓 **M.S. in Information Systems** graduate from Northeastern University (May 2026) & **B.E. in Information Science** from Visvesvaraya Technological University
-- 📊 Data Analyst experienced in **SQL, ETL pipelines, relational database modeling, and Business Intelligence (Power BI, Tableau)**
-- 🤖 Hands-on with **Machine Learning, statistical analysis, RAG pipelines, and LLM prompt engineering**—from customer churn modeling to regulatory data synthesis
-- 💡 Focused on cleaning complex datasets and translating analytical findings into **clear, decision-ready recommendations** for technical and non-technical stakeholders
-- 🌍 Open to Data, BI, and AI/Analytics opportunities (Eligible for Netherlands Orientation Year / *Zoekjaar* & HSM visas)
-- 📫 Reach me at **gaganamanohara@gmail.com**
+-  **M.S. in Information Systems** graduate from Northeastern University (May 2026) & **B.E. in Information Science** from Visvesvaraya Technological University
+-  Data Analyst experienced in **SQL, ETL pipelines, relational database modeling, and Business Intelligence (Power BI, Tableau)**
+-  Hands-on with **Machine Learning, statistical analysis, RAG pipelines, and LLM prompt engineering**—from customer churn modeling to regulatory data synthesis
+-  Focused on cleaning complex datasets and translating analytical findings into **clear, decision-ready recommendations** for technical and non-technical stakeholders
+-  Open to Data, BI, and AI/Analytics opportunities (Eligible for Netherlands Orientation Year / *Zoekjaar* & HSM visas)
+-  Reach me at **gaganamanohara@gmail.com**
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 **Programming, Databases & Data Engineering**
 <p align="left">
@@ -48,28 +48,20 @@
 
 ---
 
-### 🚀 Featured Projects
-
-- **[AI Drug Interaction Checker (RAG)](https://github.com/Gagana2572/Drug-Interaction-Checker)** — Python & Generative AI retrieval pipeline (LangChain, FAISS, Groq/Llama 3.1) that extracts, audits, and synthesizes regulatory label content from the NIH RxNorm and OpenFDA APIs into structured clinical risk summaries, achieving a **0% silent-failure rate** across validation testing.
-- **[E-Commerce Customer Churn Prediction Pipeline](https://github.com/Gagana2572/Ecommerce_Customer_Churn_Prediction_Model)** — End-to-end churn prediction on the Olist Brazilian E-Commerce dataset using SQLite and Python (`pandas`), engineering RFM features with a strict temporal cutoff to prevent data leakage, screening signals via t-tests, and training Logistic Regression (0.75 F1) and Random Forest (0.96 F1) models to guide retention strategy.
-- **[Interactive Customer & Sales Performance Dashboard](https://public.tableau.com/app/profile/gagana.manohara/viz/Book1_17897692925930/SalesDashboard)** — Analyzed two years of multi-table transactional data across 4 relational tables using SQL joins and aggregations to build two linked Tableau exhibits (Sales & Customer views) tracking revenue trends, regional performance, and product category profitability.
-
----
-
-### 💼 Experience Highlights
+###  Experience Highlights
 
 - **Graduate Teaching Assistant — Northeastern University** *(Jan 2026 – Apr 2026)*: Mentored graduate students in SQL querying, relational database design, and analytical problem-solving during lab sessions and code reviews.
 - **Data Analyst Intern — Capgemini Pvt Ltd (with ICT Academy)** *(Aug 2023 – Dec 2023)*: Designed a normalized 4-entity relational schema in Microsoft SQL Server and built automated ETL pipelines that streamlined 5+ recurring operational reports.
 
 ---
 
-### 📄 Publication
+###  Publication
 
 - Co-authored peer-reviewed research published in **JETIR (2024)** proposing a hybrid Blockchain-IoT architecture for tamper-proof food supply chain traceability.
 
 ---
 
-### 🤝 Connect with Me
+###  Connect with Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/gaganamanohara/" target="_blank">
